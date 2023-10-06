@@ -13,6 +13,15 @@ body{
 }
 
 
+header button{
+    background: none;
+    margin: 15px 5px 0px 215px;
+}
+
+header a{
+    margin-left: 10px;
+}
+
 /* 1st section */
 section:first-child h1{
     width: 250px;
@@ -259,8 +268,7 @@ main section:first-child a{
 
 
 #blockchains{
-    margin-top: -700px;
-    margin-bottom: 700px;
+    margin-top: 600px;
     display: inline-flex;
     padding: 8px 20px 8px 8px;
     align-items: center;
