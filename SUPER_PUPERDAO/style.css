@@ -32,6 +32,7 @@ header a strong{
     width: 270px;
     margin-left: auto;
     margin-right: auto;
+
     margin-top: 50px;
     font-style: normal;
     font-weight: 700;
@@ -67,9 +68,28 @@ header a strong{
     opacity: 0.8;
 }
 
-#getStarted{
-    margin-top: 30px;
-    margin-left: 30%;
+
+
+.parentStarted {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    overflow: auto;
+}
+
+.getStarted{
+    width: 200px;
+    position: absolute;
+    left: 50%;
+    margin: -100px 0 0 -100px;
+    text-align: center;
+    
+}
+
+.getStarted{
+    margin-top: 320px;
     display: inline-flex;
     padding: 8px 28px;
     justify-content: center;
@@ -86,3 +106,162 @@ header a strong{
     font-weight: 700;
     line-height: 32px; /* 200% */
 }
+
+/* 2nd section */
+
+.snd_section h2{
+    margin-top: 20px;
+    width: 350px;
+    font-size: 30px;
+
+    margin-left: auto;
+    margin-right: auto;
+    font-style: normal;
+    text-align: center;
+    position: relative;
+}
+
+.snd_section svg{
+    position: relative;
+    left: 50%;
+    -webkit-transform: translateX(-50%);
+    -ms-transform: translateX(-50%);
+    transform: translateX(-50%);
+    top: -15px;
+    z-index: -1;
+}
+
+.snd_section h3{
+    position: absolute;
+    left: 50%;
+    margin: 15px 0 0 -170px;
+    text-align: center;
+    color: #FFD600;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 24px; 
+}
+
+.snd_section p{
+    margin-top: 40px;
+    
+    width: 290px;
+    margin-left: 7%;
+    
+
+    color: #FFF;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 24px;
+}
+
+.parentTemplate {
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    overflow: auto;
+}
+
+.parentTemplate div{
+    width: 200px;
+    position: absolute;
+    left: 50%;
+    margin: 0px 0 0 -184px;
+    text-align: center;
+}
+
+.parentTemplate div p{
+    text-align: start;
+}
+
+.superpowerBR{
+    margin-top: 80px;
+}
+/* 3rd section */
+
+#bgApps{
+    width: 90%;
+    position: absolute;
+    left: 50%;
+    margin: 100px 0 0 -45%;
+
+    height: 768px;
+    border-radius: 16px;
+    border: 3px solid #FFD12F;
+    background: rgba(255, 255, 255, 0.02);
+}
+
+.apps{
+    margin-left: 50%;
+    margin-top: 20px;
+    color: #FFD600;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 24px;
+}
+
+.wing1{
+    position: absolute;
+    left: 50%;
+    margin-top: 25px;
+    -webkit-transform: translateX(-50%);
+    -ms-transform: translateX(-50%);
+    transform: translateX(-50%);
+    margin-left: -20px;
+}
+
+.apps_rect{
+    display: inline-flex;
+    height: 24px;
+    padding-right: 4px;
+    align-items: flex-start;
+    flex-shrink: 0;
+
+    border-radius: 4px;
+    background: rgba(255, 255, 255, 0.10);
+}
+
+.parentAppsList{
+    width: 100%;
+    top: 0;
+    left: 0;
+    overflow: auto;
+    margin-bottom: 550px;
+}
+
+
+.parentAppsList div{
+    display: inline-flex;
+    height: 24px;
+    width: 20px;
+    
+    align-items: flex-start;
+    flex-shrink: 0;
+    border-radius: 4px;
+    background: rgba(255, 255, 255, 0.10);
+
+    position: absolute;
+    left: 50%;
+    margin: 0px 0 0 0px;
+    text-align: center;
+}
+
+.parentAppsList div ul{
+    list-style: none;
+    margin-top: 0px;
+}
+
+
+
+
+#Roadmap{
+    margin-top: 990px;
+}
+
+
+
+
