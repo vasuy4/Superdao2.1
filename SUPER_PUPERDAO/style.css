@@ -566,3 +566,141 @@ header a strong{
     font-weight: 700;
     line-height: 32px; /* 200% */
 }
+
+.about-header{
+    margin-top: 100px;
+}
+
+.about-header h2{
+    text-align: center;
+}
+
+.about-header svg{
+    width: 200px;
+    position: absolute;
+    left: 50%;
+    margin: -13px 0 0 -100px;
+    text-align: center;
+    z-index: -1;
+}
+
+.about{
+    margin-top: 40px;
+    width: 288px;
+    position: relative;
+    left: 50%;
+    margin: -36px 0 0 -144px;
+}
+
+#LMore img{
+    flex-shrink: 0;
+    border-radius: 20px 20px 0px 0px;
+    margin-top: 55px;
+    text-align: center;
+}
+
+.about svg{
+    width: 288px;
+    margin-top: -45px;
+    z-index: -1;
+}
+
+#LMore h4{
+    position: relative;
+    color: #FFD600;
+    font-size: 15px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 32px; /* 213.333% */
+    letter-spacing: 0.4px;
+    text-transform: uppercase;
+
+
+    margin-left: 20px;
+}
+
+#LMore p{
+    width: 288px;
+    position: absolute;
+    color: #FFF;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 24px; /* 150% */
+    
+    margin-left: 20px;
+}
+
+
+
+#Jobs h2{
+    margin-top: 50px;
+    text-align: center;
+    color: #FFF;
+    text-align: center;
+    text-shadow: 0px 2px 25px rgba(0, 0, 0, 0.60);
+    font-size: 28px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 32px; /* 114.286% */
+}
+
+.underlineJobs{
+    width: 200px;
+    position: absolute;
+    left: 50%;
+    margin: -13px 0 0 -100px;
+    text-align: center;
+    z-index: -1;
+}
+
+.logos{
+    max-width: 300px;
+    height: 250px;
+    position: relative;
+    left: 50%;
+    margin: 28px 0 0 -150px;
+    text-align: center;
+}
+
+.logos ul{
+    list-style: none;
+}
+
+.logos ul li{
+    display: inline-flex;
+}
+
+
+.names{
+    max-width: 500px;
+    height: 250px;
+    position: relative;
+    left: 50%;
+    margin: -50px 0 0 -250px;
+    text-align: center;
+}
+
+.names ul{
+    list-style: none;
+}
+
+.names div{
+    display: inline-flex;
+    padding: 8px 20px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 12px;
+    border: 2px solid rgba(255, 255, 255, 0.15);
+    
+    margin-top: 10px;
+}
+
+.names ul li{
+    display: inline-flex;
+}
+
+
+footer div{
+    fill: linear-gradient(180deg, #FFD600 0%, #FFC700 100%);
+}
