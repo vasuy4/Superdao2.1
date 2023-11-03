@@ -1,5 +1,5 @@
 *{
-    font-family: "PT mono";
+    font-family: "PT mono", 'Shanti', sans-serif;
     box-sizing: border-box;
     padding: 0;
     margin: 0;
@@ -237,6 +237,8 @@ header a strong{
     left: 50%;
     margin: 18px 0 0 -150px;
     text-align: center;
+    list-style: none;
+
 }
 
 .list1 ul{
