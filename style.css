@@ -92,6 +92,10 @@ header a strong{
     overflow: auto;
 }
 
+.parentStarted a:focus {
+    outline: 3px solid black;
+}
+
 .getStarted{
     width: 200px;
     position: absolute;
@@ -118,6 +122,10 @@ header a strong{
     font-style: normal;
     font-weight: 700;
     line-height: 32px; /* 200% */
+}
+
+.getStarted:focus{
+    outline: 3px solid black;
 }
 
 /* 2nd section */
